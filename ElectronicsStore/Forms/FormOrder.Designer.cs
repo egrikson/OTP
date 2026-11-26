@@ -2,15 +2,8 @@ namespace ElectronicsStore.Forms
 {
     partial class FormOrder
     {
-        /// <summary>
-        /// Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer components = null;
 
-        /// <summary>
-        /// Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))
@@ -22,10 +15,6 @@ namespace ElectronicsStore.Forms
 
         #region Windows Form Designer generated code
 
-        /// <summary>
-        /// Required method for Designer support - do not modify
-        /// the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
             labelCustomer = new Label();
@@ -45,78 +34,60 @@ namespace ElectronicsStore.Forms
             groupBoxProducts.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dataGridViewProducts).BeginInit();
             SuspendLayout();
-            //
-            // labelCustomer
-            //
+
             labelCustomer.AutoSize = true;
             labelCustomer.Location = new Point(12, 15);
             labelCustomer.Name = "labelCustomer";
             labelCustomer.Size = new Size(49, 15);
             labelCustomer.TabIndex = 0;
             labelCustomer.Text = "Клиент:";
-            //
-            // comboBoxCustomer
-            //
+
             comboBoxCustomer.DropDownStyle = ComboBoxStyle.DropDownList;
             comboBoxCustomer.FormattingEnabled = true;
             comboBoxCustomer.Location = new Point(155, 12);
             comboBoxCustomer.Name = "comboBoxCustomer";
             comboBoxCustomer.Size = new Size(315, 23);
             comboBoxCustomer.TabIndex = 1;
-            //
-            // labelDeliveryType
-            //
+
             labelDeliveryType.AutoSize = true;
             labelDeliveryType.Location = new Point(12, 50);
             labelDeliveryType.Name = "labelDeliveryType";
             labelDeliveryType.Size = new Size(107, 15);
             labelDeliveryType.TabIndex = 2;
             labelDeliveryType.Text = "Способ получения:";
-            //
-            // comboBoxDeliveryType
-            //
+
             comboBoxDeliveryType.DropDownStyle = ComboBoxStyle.DropDownList;
             comboBoxDeliveryType.FormattingEnabled = true;
             comboBoxDeliveryType.Location = new Point(155, 47);
             comboBoxDeliveryType.Name = "comboBoxDeliveryType";
             comboBoxDeliveryType.Size = new Size(315, 23);
             comboBoxDeliveryType.TabIndex = 3;
-            //
-            // labelDeliveryAddress
-            //
+
             labelDeliveryAddress.AutoSize = true;
             labelDeliveryAddress.Location = new Point(12, 85);
             labelDeliveryAddress.Name = "labelDeliveryAddress";
             labelDeliveryAddress.Size = new Size(95, 15);
             labelDeliveryAddress.TabIndex = 4;
             labelDeliveryAddress.Text = "Адрес доставки:";
-            //
-            // textBoxDeliveryAddress
-            //
+
             textBoxDeliveryAddress.Location = new Point(155, 82);
             textBoxDeliveryAddress.Name = "textBoxDeliveryAddress";
             textBoxDeliveryAddress.Size = new Size(315, 23);
             textBoxDeliveryAddress.TabIndex = 5;
-            //
-            // labelDate
-            //
+
             labelDate.AutoSize = true;
             labelDate.Location = new Point(12, 120);
             labelDate.Name = "labelDate";
             labelDate.Size = new Size(75, 15);
             labelDate.TabIndex = 6;
             labelDate.Text = "Дата заказа:";
-            //
-            // dateTimePickerDate
-            //
+
             dateTimePickerDate.Enabled = false;
             dateTimePickerDate.Location = new Point(155, 117);
             dateTimePickerDate.Name = "dateTimePickerDate";
             dateTimePickerDate.Size = new Size(315, 23);
             dateTimePickerDate.TabIndex = 7;
-            //
-            // groupBoxProducts
-            //
+
             groupBoxProducts.Controls.Add(dataGridViewProducts);
             groupBoxProducts.Location = new Point(12, 152);
             groupBoxProducts.Name = "groupBoxProducts";
@@ -124,9 +95,7 @@ namespace ElectronicsStore.Forms
             groupBoxProducts.TabIndex = 8;
             groupBoxProducts.TabStop = false;
             groupBoxProducts.Text = "Товары";
-            //
-            // dataGridViewProducts
-            //
+
             dataGridViewProducts.AllowUserToResizeColumns = false;
             dataGridViewProducts.AllowUserToResizeRows = false;
             dataGridViewProducts.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
@@ -138,19 +107,13 @@ namespace ElectronicsStore.Forms
             dataGridViewProducts.Name = "dataGridViewProducts";
             dataGridViewProducts.Size = new Size(452, 208);
             dataGridViewProducts.TabIndex = 0;
-            //
-            // ColumnProduct
-            //
+
             ColumnProduct.HeaderText = "Товар";
             ColumnProduct.Name = "ColumnProduct";
-            //
-            // ColumnCount
-            //
+
             ColumnCount.HeaderText = "Количество";
             ColumnCount.Name = "ColumnCount";
-            //
-            // buttonSave
-            //
+
             buttonSave.Location = new Point(200, 395);
             buttonSave.Name = "buttonSave";
             buttonSave.Size = new Size(125, 32);
@@ -158,9 +121,7 @@ namespace ElectronicsStore.Forms
             buttonSave.Text = "Сохранить";
             buttonSave.UseVisualStyleBackColor = true;
             buttonSave.Click += ButtonSave_Click;
-            //
-            // buttonCancel
-            //
+
             buttonCancel.Location = new Point(345, 395);
             buttonCancel.Name = "buttonCancel";
             buttonCancel.Size = new Size(125, 32);
@@ -168,9 +129,7 @@ namespace ElectronicsStore.Forms
             buttonCancel.Text = "Отмена";
             buttonCancel.UseVisualStyleBackColor = true;
             buttonCancel.Click += ButtonCancel_Click;
-            //
-            // FormOrder
-            //
+
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(484, 441);
