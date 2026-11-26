@@ -2,15 +2,8 @@ namespace ElectronicsStore.Forms
 {
     partial class FormSuppliers
     {
-        /// <summary>
-        /// Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer components = null;
 
-        /// <summary>
-        /// Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))
@@ -22,10 +15,6 @@ namespace ElectronicsStore.Forms
 
         #region Windows Form Designer generated code
 
-        /// <summary>
-        /// Required method for Designer support - do not modify
-        /// the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
             panelButtons = new Panel();
@@ -36,9 +25,7 @@ namespace ElectronicsStore.Forms
             panelButtons.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dataGridViewData).BeginInit();
             SuspendLayout();
-            //
-            // panelButtons
-            //
+
             panelButtons.Controls.Add(buttonDel);
             panelButtons.Controls.Add(buttonUpd);
             panelButtons.Controls.Add(buttonAdd);
@@ -47,9 +34,7 @@ namespace ElectronicsStore.Forms
             panelButtons.Name = "panelButtons";
             panelButtons.Size = new Size(140, 411);
             panelButtons.TabIndex = 1;
-            //
-            // buttonDel
-            //
+
             buttonDel.Location = new Point(15, 108);
             buttonDel.Name = "buttonDel";
             buttonDel.Size = new Size(110, 32);
@@ -57,9 +42,7 @@ namespace ElectronicsStore.Forms
             buttonDel.Text = "Удалить";
             buttonDel.UseVisualStyleBackColor = true;
             buttonDel.Click += ButtonDel_Click;
-            //
-            // buttonUpd
-            //
+
             buttonUpd.Location = new Point(15, 64);
             buttonUpd.Name = "buttonUpd";
             buttonUpd.Size = new Size(110, 32);
@@ -67,9 +50,7 @@ namespace ElectronicsStore.Forms
             buttonUpd.Text = "Изменить";
             buttonUpd.UseVisualStyleBackColor = true;
             buttonUpd.Click += ButtonUpd_Click;
-            //
-            // buttonAdd
-            //
+
             buttonAdd.Location = new Point(15, 20);
             buttonAdd.Name = "buttonAdd";
             buttonAdd.Size = new Size(110, 32);
@@ -77,9 +58,7 @@ namespace ElectronicsStore.Forms
             buttonAdd.Text = "Добавить";
             buttonAdd.UseVisualStyleBackColor = true;
             buttonAdd.Click += ButtonAdd_Click;
-            //
-            // dataGridViewData
-            //
+
             dataGridViewData.AllowUserToAddRows = false;
             dataGridViewData.AllowUserToDeleteRows = false;
             dataGridViewData.AllowUserToResizeColumns = false;
@@ -95,9 +74,7 @@ namespace ElectronicsStore.Forms
             dataGridViewData.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
             dataGridViewData.Size = new Size(644, 411);
             dataGridViewData.TabIndex = 0;
-            //
-            // FormSuppliers
-            //
+
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(784, 411);
