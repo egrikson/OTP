@@ -26,6 +26,9 @@ namespace ElectronicsStore
             ordersToolStripMenuItem = new ToolStripMenuItem();
             suppliesToolStripMenuItem = new ToolStripMenuItem();
             reportsToolStripMenuItem = new ToolStripMenuItem();
+            directoriesReportToolStripMenuItem = new ToolStripMenuItem();
+            productMovementReportToolStripMenuItem = new ToolStripMenuItem();
+            orderCategoryReportToolStripMenuItem = new ToolStripMenuItem();
             menuStrip.SuspendLayout();
             SuspendLayout();
 
@@ -71,9 +74,25 @@ namespace ElectronicsStore
             suppliesToolStripMenuItem.Text = "Поставки товаров";
             suppliesToolStripMenuItem.Click += SuppliesToolStripMenuItem_Click;
 
+            reportsToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[]
+            {
+                directoriesReportToolStripMenuItem, productMovementReportToolStripMenuItem, orderCategoryReportToolStripMenuItem
+            });
             reportsToolStripMenuItem.Name = "reportsToolStripMenuItem";
             reportsToolStripMenuItem.Size = new Size(60, 20);
             reportsToolStripMenuItem.Text = "Отчеты";
+
+            directoriesReportToolStripMenuItem.Name = "directoriesReportToolStripMenuItem";
+            directoriesReportToolStripMenuItem.Text = "Справочники (Word)";
+            directoriesReportToolStripMenuItem.Click += DirectoriesReportToolStripMenuItem_Click;
+
+            productMovementReportToolStripMenuItem.Name = "productMovementReportToolStripMenuItem";
+            productMovementReportToolStripMenuItem.Text = "Движение товаров (Excel)";
+            productMovementReportToolStripMenuItem.Click += ProductMovementReportToolStripMenuItem_Click;
+
+            orderCategoryReportToolStripMenuItem.Name = "orderCategoryReportToolStripMenuItem";
+            orderCategoryReportToolStripMenuItem.Text = "Заказы по категориям (PDF)";
+            orderCategoryReportToolStripMenuItem.Click += OrderCategoryReportToolStripMenuItem_Click;
 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
@@ -100,5 +119,8 @@ namespace ElectronicsStore
         private ToolStripMenuItem ordersToolStripMenuItem;
         private ToolStripMenuItem suppliesToolStripMenuItem;
         private ToolStripMenuItem reportsToolStripMenuItem;
+        private ToolStripMenuItem directoriesReportToolStripMenuItem;
+        private ToolStripMenuItem productMovementReportToolStripMenuItem;
+        private ToolStripMenuItem orderCategoryReportToolStripMenuItem;
     }
 }

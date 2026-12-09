@@ -23,11 +23,18 @@ public partial class FormElectronicsStore : Form
 
     private void SuppliesToolStripMenuItem_Click(object sender, EventArgs e) => ShowForm<FormSupplies>();
 
+    private void DirectoriesReportToolStripMenuItem_Click(object sender, EventArgs e) => ShowForm<FormDirectoriesReport>();
+
+    private void ProductMovementReportToolStripMenuItem_Click(object sender, EventArgs e) => ShowForm<FormProductMovementReport>();
+
+    private void OrderCategoryReportToolStripMenuItem_Click(object sender, EventArgs e) => ShowForm<FormOrderCategoryReport>();
+
     private void ShowForm<TForm>() where TForm : Form
     {
         try
         {
-            _container.Resolve<TForm>().ShowDialog();
+            using var form = _container.Resolve<TForm>();
+            form.ShowDialog(this);
         }
         catch (Exception ex)
         {

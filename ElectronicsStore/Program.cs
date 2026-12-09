@@ -1,3 +1,4 @@
+using ElectronicsStore.Reports;
 using ElectronicsStore.Repositories;
 using ElectronicsStore.Repositories.Implementations;
 using Microsoft.Extensions.Configuration;
@@ -31,6 +32,9 @@ internal static class Program
         container.RegisterType<ISupplierRepository, SupplierRepository>(new TransientLifetimeManager());
         container.RegisterType<IOrderRepository, OrderRepository>(new TransientLifetimeManager());
         container.RegisterType<ISupplyRepository, SupplyRepository>(new TransientLifetimeManager());
+        container.RegisterType<DirectoriesReport>();
+        container.RegisterType<ProductMovementReport>();
+        container.RegisterType<OrderCategoryReport>();
 
         return container;
     }
