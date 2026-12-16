@@ -86,4 +86,24 @@ internal class OrderRepository : IOrderRepository
             throw;
         }
     }
+
+    public IEnumerable<OrderItem> ReadOrderItems(DateTime dateFrom, DateTime dateBefore)
+    {
+        _logger.LogInformation("Чтение позиций заказов с {DateFrom} до {DateBefore}", dateFrom, dateBefore);
+        try
+        {
+            var orders = _context.Orders
+                .Where(order => order.OrderDate >= dateFrom && order.OrderDate < dateBefore);
+            var items = _context.OrderItems.AsNoTracking()
+                .Join(orders, item => item.OrderId, order => order.Id, (item, order) => item)
+                .ToList();
+            _logger.LogDebug("Прочитано позиций заказов: {Count}", items.Count);
+            return items;
+        }
+        catch (Exception ex)
+        {
+            _logger.LogError(ex, "Ошибка при чтении позиций заказов");
+            throw;
+        }
+    }
 }
